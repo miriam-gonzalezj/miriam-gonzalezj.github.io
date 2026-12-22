@@ -168,7 +168,7 @@ footer{border-top:1px solid var(--line);padding-top:20px;font-size:14px;color:va
     <article class="case">
       <div>
         <span class="tag">Product · personal project</span>
-        <div class="case-head"><img src="logo-targetbell.png" width="56" height="56" alt="TargetBell app icon"><h3>TargetBell: price alerts for US stocks, in Mexican pesos</h3></div>
+        <div class="case-head"><img src="logo-targetbell.png" width="56" height="56" alt="TargetBell app icon"><h3>TargetBell: price alerts for US stocks, in dollars or Mexican pesos</h3></div>
         <div class="beat"><span class="label">Problem</span><p>I invest on my own through the Mexican market and already know the price I want, but I can't watch the market all day. My broker's alerts stopped arriving, an update erased them, and its orders are canceled at the close, so I was checking prices by hand.</p></div>
         <div class="beat"><span class="label">Decision</span><p>I wrote the requirements and directed Claude. The price checks run in the cloud (GitHub Actions, every 30 minutes in market hours) and send a Telegram message. The Android app is only a remote control for the alerts: no background work, no passwords or secrets stored in it, and it never overwrites a change made elsewhere.</p></div>
         <div class="beat"><span class="label">Real use</span><p>GitHub's scheduler skipped the checks, so I added an external trigger that starts them on time. Version 2.0 added alerts on a % move, compared with the previous close or the recent high or low.</p></div>
